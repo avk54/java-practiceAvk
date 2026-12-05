@@ -1,0 +1,95 @@
+Separate Even and Odd Numbers
+
+Move all even numbers to the left and odd numbers to the right using two pointers.
+
+Pattern: Opposite-direction pointers
+
+Easy
+
+
+02
+Move All Negative Numbers to the Left
+
+Rearrange an array so negative values come before non-negative values.
+
+Pattern: Partitioning
+
+Easy
+
+
+03
+Remove Duplicate Elements
+
+Given a sorted array, remove duplicates in-place and return the new logical length.
+
+Pattern: Slow and fast pointers
+
+Easy
+
+
+04
+Move Zeroes to the End
+
+Move all zeroes to the end without changing the relative order of non-zero elements.
+
+Pattern: Slow and fast pointers
+
+Easy
+
+
+05
+Find a Pair With a Target Difference
+
+Find whether two elements in a sorted array have an absolute difference equal to K.
+
+Pattern: Opposite-direction / same-direction reasoning
+
+Medium
+
+
+06
+Merge Two Sorted Arrays
+
+Combine two sorted arrays into one sorted array without sorting the result again.
+
+Pattern: Two arrays, two pointers
+
+Medium
+
+
+07
+Find Triplets With a Given Sum
+
+Find all unique triplets whose sum equals a target.
+
+Pattern: Fixed pointer + two pointers
+
+Medium
+
+
+08
+Check Whether an Array Is a Palindrome
+
+Determine whether an array reads the same forward and backward.
+
+Pattern: Converging pointers
+
+Medium
+
+
+09
+Maximum Water Container
+
+Given heights, find the maximum water area between two vertical lines.
+
+Pattern: Greedy two pointers
+
+Hard
+
+
+10
+Smallest Subarray With Sum at Least K
+
+Find the minimum-length contiguous subarray with sum at least K. Assume positive integers.
+
+Pattern: Sliding window (two pointers)
